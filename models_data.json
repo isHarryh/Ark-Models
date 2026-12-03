@@ -20,7 +20,7 @@
         "Rarity_5": "五星",
         "Rarity_6": "六星"
     },
-    "gameDataVersionDescription": "Producer: ArkUnpacker 5\nDate: 2026-11-15\n",
+    "gameDataVersionDescription": "Producer: ArkUnpacker 5\nDate: 2026-12-04\n",
     "gameDataServerRegion": "zh_CN",
     "data": {
         "285_medic2": {
@@ -3683,6 +3683,24 @@
                 ".skel": "build_char_494_vendla.skel"
             }
         },
+        "4241_renatu": {
+            "assetId": "build_char_4241_renatu",
+            "type": "Operator",
+            "style": "BuildingDefault",
+            "name": "初旬",
+            "appellation": "Renature",
+            "skinGroupId": "DEFAULT",
+            "skinGroupName": "默认服装",
+            "sortTags": [
+                "Operator",
+                "Rarity_5"
+            ],
+            "assetList": {
+                ".atlas": "build_char_4241_renatu.atlas",
+                ".png": "build_char_4241_renatu.png",
+                ".skel": "build_char_4241_renatu.skel"
+            }
+        },
         "4071_peper": {
             "assetId": "build_char_4071_peper",
             "type": "Operator",
@@ -4456,6 +4474,24 @@
                 ".atlas": "build_char_4177_brigid.atlas",
                 ".png": "build_char_4177_brigid.png",
                 ".skel": "build_char_4177_brigid.skel"
+            }
+        },
+        "4240_roland": {
+            "assetId": "build_char_4240_roland",
+            "type": "Operator",
+            "style": "BuildingDefault",
+            "name": "罗兰",
+            "appellation": "Roland",
+            "skinGroupId": "DEFAULT",
+            "skinGroupName": "默认服装",
+            "sortTags": [
+                "Operator",
+                "Rarity_5"
+            ],
+            "assetList": {
+                ".atlas": "build_char_4240_roland.atlas",
+                ".png": "build_char_4240_roland.png",
+                ".skel": "build_char_4240_roland.skel"
             }
         },
         "4015_spuria": {
@@ -6138,6 +6174,24 @@
                 ".atlas": "build_char_450_necras.atlas",
                 ".png": "build_char_450_necras.png",
                 ".skel": "build_char_450_necras"
+            }
+        },
+        "4152_morphs": {
+            "assetId": "build_char_4152_morphs",
+            "type": "Operator",
+            "style": "BuildingDefault",
+            "name": "莫菲丝",
+            "appellation": "Morpheus",
+            "skinGroupId": "DEFAULT",
+            "skinGroupName": "默认服装",
+            "sortTags": [
+                "Operator",
+                "Rarity_6"
+            ],
+            "assetList": {
+                ".atlas": "build_char_4152_morphs.atlas",
+                ".png": "build_char_4152_morphs.png",
+                ".skel": "build_char_4152_morphs.skel"
             }
         },
         "206_gnosis": {
@@ -10597,6 +10651,44 @@
                 ".skel": "build_char_4039_horn_epoque#59.skel"
             }
         },
+        "248_mgllan_epoque#60": {
+            "assetId": "build_char_248_mgllan_epoque#60",
+            "type": "Operator",
+            "style": "BuildingSkin",
+            "name": "麦哲伦",
+            "appellation": "Magallan",
+            "skinGroupId": "2026#epoque#11",
+            "skinGroupName": "时代/LX",
+            "sortTags": [
+                "Operator",
+                "Rarity_6",
+                "Skinned"
+            ],
+            "assetList": {
+                ".atlas": "build_char_248_mgllan_epoque#60.atlas",
+                ".png": "build_char_248_mgllan_epoque#60.png",
+                ".skel": "build_char_248_mgllan_epoque#60.skel"
+            }
+        },
+        "4203_kichi_epoque#61": {
+            "assetId": "build_char_4203_kichi_epoque#61",
+            "type": "Operator",
+            "style": "BuildingSkin",
+            "name": "吉星",
+            "appellation": "Kichisei",
+            "skinGroupId": "2026#epoque#12",
+            "skinGroupName": "时代/LXI",
+            "sortTags": [
+                "Operator",
+                "Rarity_5",
+                "Skinned"
+            ],
+            "assetList": {
+                ".atlas": "build_char_4203_kichi_epoque#61.atlas",
+                ".png": "build_char_4203_kichi_epoque#61.png",
+                ".skel": "build_char_4203_kichi_epoque#61.skel"
+            }
+        },
         "120_hibisc_nian#1": {
             "assetId": "build_char_120_hibisc_nian#1",
             "type": "Operator",
@@ -13953,6 +14045,25 @@
                 ".skel": "build_char_1036_fang2_snow#8.skel"
             }
         },
+        "188_helage_snow#9": {
+            "assetId": "build_char_188_helage_snow#9",
+            "type": "Operator",
+            "style": "BuildingSkin",
+            "name": "赫拉格",
+            "appellation": "Hellagur",
+            "skinGroupId": "2026#xmas",
+            "skinGroupName": "冰原信使/IX",
+            "sortTags": [
+                "Operator",
+                "Rarity_6",
+                "Skinned"
+            ],
+            "assetList": {
+                ".atlas": "build_char_188_helage_snow#9.atlas",
+                ".png": "build_char_188_helage_snow#9.png",
+                ".skel": "build_char_188_helage_snow#9.skel"
+            }
+        },
         "103_angel_wild#1": {
             "assetId": "build_char_103_angel_wild#1",
             "type": "Operator",
@@ -15646,6 +15757,26 @@
                 ".atlas": "build_char_4104_coldst_striker#3.atlas",
                 ".png": "build_char_4104_coldst_striker#3.png",
                 ".skel": "build_char_4104_coldst_striker#3.skel"
+            }
+        },
+        "1047_halo2_striker#4": {
+            "assetId": "build_char_1047_halo2_striker#4",
+            "type": "Operator",
+            "style": "BuildingSkin",
+            "name": "溯光星源",
+            "appellation": "Astgenne the Lightchaser",
+            "skinGroupId": "2026#striker",
+            "skinGroupName": "雷神推进者/IV",
+            "sortTags": [
+                "Operator",
+                "Special",
+                "Rarity_6",
+                "Skinned"
+            ],
+            "assetList": {
+                ".atlas": "build_char_1047_halo2_striker#4.atlas",
+                ".png": "build_char_1047_halo2_striker#4.png",
+                ".skel": "build_char_1047_halo2_striker#4.skel"
             }
         },
         "017_huang_as#1": {
@@ -26457,6 +26588,258 @@
                 ".skel": "enemy_1023_jmage_2.skel"
             }
         },
+        "10243_dctppr": {
+            "assetId": "enemy_10243_dctppr",
+            "type": "Enemy",
+            "style": null,
+            "name": "飞天试卷",
+            "appellation": null,
+            "skinGroupId": "EnemyNormal",
+            "skinGroupName": "普通敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyNormal"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10243_dctppr.atlas",
+                ".png": "enemy_10243_dctppr.png",
+                ".skel": "enemy_10243_dctppr.skel"
+            }
+        },
+        "10243_dctppr_2": {
+            "assetId": "enemy_10243_dctppr_2",
+            "type": "Enemy",
+            "style": null,
+            "name": "不及格试卷",
+            "appellation": null,
+            "skinGroupId": "EnemyNormal",
+            "skinGroupName": "普通敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyNormal"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10243_dctppr_2.atlas",
+                ".png": "enemy_10243_dctppr_2.png",
+                ".skel": "enemy_10243_dctppr_2.skel"
+            }
+        },
+        "10244_dctdog": {
+            "assetId": "enemy_10244_dctdog",
+            "type": "Enemy",
+            "style": null,
+            "name": "“吱呀”邮差",
+            "appellation": null,
+            "skinGroupId": "EnemyNormal",
+            "skinGroupName": "普通敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyNormal"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10244_dctdog.atlas",
+                ".png": "enemy_10244_dctdog.png",
+                ".skel": "enemy_10244_dctdog.skel"
+            }
+        },
+        "10244_dctdog_2": {
+            "assetId": "enemy_10244_dctdog_2",
+            "type": "Enemy",
+            "style": null,
+            "name": "“吱呀吱呀”邮差",
+            "appellation": null,
+            "skinGroupId": "EnemyNormal",
+            "skinGroupName": "普通敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyNormal"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10244_dctdog_2.atlas",
+                ".png": "enemy_10244_dctdog_2.png",
+                ".skel": "enemy_10244_dctdog_2.skel"
+            }
+        },
+        "10245_dcttur": {
+            "assetId": "enemy_10245_dcttur",
+            "type": "Enemy",
+            "style": null,
+            "name": "邪恶钢笔",
+            "appellation": null,
+            "skinGroupId": "EnemyNormal",
+            "skinGroupName": "普通敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyNormal"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10245_dcttur.atlas",
+                ".png": "enemy_10245_dcttur.png",
+                ".skel": "enemy_10245_dcttur.skel"
+            }
+        },
+        "10245_dcttur_2": {
+            "assetId": "enemy_10245_dcttur_2",
+            "type": "Enemy",
+            "style": null,
+            "name": "超级邪恶钢笔",
+            "appellation": null,
+            "skinGroupId": "EnemyNormal",
+            "skinGroupName": "普通敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyNormal"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10245_dcttur_2.atlas",
+                ".png": "enemy_10245_dcttur_2.png",
+                ".skel": "enemy_10245_dcttur_2.skel"
+            }
+        },
+        "10246_dcttus": {
+            "assetId": "enemy_10246_dcttus",
+            "type": "Enemy",
+            "style": null,
+            "name": "“沉重的知识”",
+            "appellation": null,
+            "skinGroupId": "EnemyNormal",
+            "skinGroupName": "普通敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyNormal"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10246_dcttus.atlas",
+                ".png": "enemy_10246_dcttus.png",
+                ".skel": "enemy_10246_dcttus.skel"
+            }
+        },
+        "10246_dcttus_2": {
+            "assetId": "enemy_10246_dcttus_2",
+            "type": "Enemy",
+            "style": null,
+            "name": "“沉重的知识”",
+            "appellation": null,
+            "skinGroupId": "EnemyNormal",
+            "skinGroupName": "普通敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyNormal"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10246_dcttus_2.atlas",
+                ".png": "enemy_10246_dcttus_2.png",
+                ".skel": "enemy_10246_dcttus_2.skel"
+            }
+        },
+        "10247_dctles": {
+            "assetId": "enemy_10247_dctles",
+            "type": "Enemy",
+            "style": null,
+            "name": "复仇向阳者",
+            "appellation": null,
+            "skinGroupId": "EnemyNormal",
+            "skinGroupName": "普通敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyNormal"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10247_dctles.atlas",
+                ".png": "enemy_10247_dctles.png",
+                ".skel": "enemy_10247_dctles.skel"
+            }
+        },
+        "10247_dctles_2": {
+            "assetId": "enemy_10247_dctles_2",
+            "type": "Enemy",
+            "style": null,
+            "name": "火爆的复仇向阳者",
+            "appellation": null,
+            "skinGroupId": "EnemyNormal",
+            "skinGroupName": "普通敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyNormal"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10247_dctles_2.atlas",
+                ".png": "enemy_10247_dctles_2.png",
+                ".skel": "enemy_10247_dctles_2.skel"
+            }
+        },
+        "10248_dctapm": {
+            "assetId": "enemy_10248_dctapm",
+            "type": "Enemy",
+            "style": null,
+            "name": "林中怪屋",
+            "appellation": null,
+            "skinGroupId": "EnemyElite",
+            "skinGroupName": "精英敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyElite"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10248_dctapm.atlas",
+                ".png": "enemy_10248_dctapm.png",
+                ".skel": "enemy_10248_dctapm.skel"
+            }
+        },
+        "10248_dctapm_2": {
+            "assetId": "enemy_10248_dctapm_2",
+            "type": "Enemy",
+            "style": null,
+            "name": "林中凶屋",
+            "appellation": null,
+            "skinGroupId": "EnemyElite",
+            "skinGroupName": "精英敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyElite"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10248_dctapm_2.atlas",
+                ".png": "enemy_10248_dctapm_2.png",
+                ".skel": "enemy_10248_dctapm_2.skel"
+            }
+        },
+        "10249_dctthf": {
+            "assetId": "enemy_10249_dctthf",
+            "type": "Enemy",
+            "style": null,
+            "name": "“雨天抱怨”",
+            "appellation": null,
+            "skinGroupId": "EnemyElite",
+            "skinGroupName": "精英敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyElite"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10249_dctthf.atlas",
+                ".png": "enemy_10249_dctthf.png",
+                ".skel": "enemy_10249_dctthf.skel"
+            }
+        },
+        "10249_dctthf_2": {
+            "assetId": "enemy_10249_dctthf_2",
+            "type": "Enemy",
+            "style": null,
+            "name": "强烈的“雨天抱怨”",
+            "appellation": null,
+            "skinGroupId": "EnemyElite",
+            "skinGroupName": "精英敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyElite"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10249_dctthf_2.atlas",
+                ".png": "enemy_10249_dctthf_2.png",
+                ".skel": "enemy_10249_dctthf_2.skel"
+            }
+        },
         "1024_mortar": {
             "assetId": "enemy_1024_mortar",
             "type": "Enemy",
@@ -26492,6 +26875,92 @@
                 ".png": "enemy_1024_mortar_2.png",
                 ".skel": "enemy_1024_mortar_2.skel"
             }
+        },
+        "10250_dctmst": {
+            "assetId": "enemy_10250_dctmst",
+            "type": "Enemy",
+            "style": null,
+            "name": "简单视力表",
+            "appellation": null,
+            "skinGroupId": "EnemyElite",
+            "skinGroupName": "精英敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyElite"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10250_dctmst.atlas",
+                ".png": "enemy_10250_dctmst.png",
+                ".skel": "enemy_10250_dctmst.skel"
+            }
+        },
+        "10250_dctmst_2": {
+            "assetId": "enemy_10250_dctmst_2",
+            "type": "Enemy",
+            "style": null,
+            "name": "复杂视力表",
+            "appellation": null,
+            "skinGroupId": "EnemyElite",
+            "skinGroupName": "精英敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyElite"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10250_dctmst_2.atlas",
+                ".png": "enemy_10250_dctmst_2.png",
+                ".skel": "enemy_10250_dctmst_2.skel"
+            }
+        },
+        "10251_dctpmg": {
+            "assetId": "enemy_10251_dctpmg",
+            "type": "Enemy",
+            "style": null,
+            "name": "悠闲的萨卡兹巫师",
+            "appellation": null,
+            "skinGroupId": "EnemyElite",
+            "skinGroupName": "精英敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyElite"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10251_dctpmg.atlas",
+                ".png": "enemy_10251_dctpmg.png",
+                ".skel": "enemy_10251_dctpmg.skel"
+            }
+        },
+        "10251_dctpmg_2": {
+            "assetId": "enemy_10251_dctpmg_2",
+            "type": "Enemy",
+            "style": null,
+            "name": "忙碌的萨卡兹巫师",
+            "appellation": null,
+            "skinGroupId": "EnemyElite",
+            "skinGroupName": "精英敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyElite"
+            ],
+            "assetList": {
+                ".atlas": "enemy_10251_dctpmg_2.atlas",
+                ".png": "enemy_10251_dctpmg_2.png",
+                ".skel": "enemy_10251_dctpmg_2.skel"
+            }
+        },
+        "10252_dctmcn": {
+            "assetId": "enemy_10252_dctmcn",
+            "type": "Enemy",
+            "style": null,
+            "name": "“梦境通讯”",
+            "appellation": null,
+            "skinGroupId": "EnemyNormal",
+            "skinGroupName": "普通敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyNormal"
+            ],
+            "assetList": {}
         },
         "10253_dsjxb": {
             "assetId": "enemy_10253_dsjxb",
@@ -44940,6 +45409,24 @@
                 ".atlas": "enemy_1597_agbbms.atlas",
                 ".png": "enemy_1597_agbbms.png",
                 ".skel": "enemy_1597_agbbms.skel"
+            }
+        },
+        "1599_dctwch": {
+            "assetId": "enemy_1599_dctwch",
+            "type": "Enemy",
+            "style": null,
+            "name": "“邪恶巫婆”",
+            "appellation": null,
+            "skinGroupId": "EnemyBoss",
+            "skinGroupName": "领袖敌人",
+            "sortTags": [
+                "Enemy",
+                "EnemyBoss"
+            ],
+            "assetList": {
+                ".atlas": "enemy_1599_dctwch.atlas",
+                ".png": "enemy_1599_dctwch.png",
+                ".skel": "enemy_1599_dctwch.skel"
             }
         },
         "1602_blksnk": {

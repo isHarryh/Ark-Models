@@ -1,0 +1,167 @@
+
+enemy_10250_dctmst.png
+size: 252,252
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+C_Body
+  rotate: false
+  xy: 2, 34
+  size: 199, 198
+  orig: 202, 198
+  offset: 3, 0
+  index: -1
+C_E_01
+  rotate: true
+  xy: 202, 135
+  size: 35, 18
+  orig: 35, 18
+  offset: 0, 0
+  index: -1
+C_E_02
+  rotate: true
+  xy: 32, 19
+  size: 25, 31
+  orig: 25, 31
+  offset: 0, 0
+  index: -1
+C_E_03
+  rotate: false
+  xy: 217, 3
+  size: 26, 21
+  orig: 26, 21
+  offset: 0, 0
+  index: -1
+C_E_04
+  rotate: false
+  xy: 181, 23
+  size: 34, 29
+  orig: 34, 29
+  offset: 0, 0
+  index: -1
+C_Fog_01
+  rotate: false
+  xy: 47, 4
+  size: 15, 13
+  orig: 15, 15
+  offset: 0, 2
+  index: -1
+C_Fog_02
+  rotate: false
+  xy: 126, 10
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+C_L_Ear
+  rotate: 180
+  xy: 221, 148
+  size: 29, 57
+  orig: 29, 57
+  offset: 0, 0
+  index: -1
+C_L_Eye
+  rotate: 180
+  xy: 79, 5
+  size: 45, 33
+  orig: 45, 33
+  offset: 0, 0
+  index: -1
+C_L_Fog_01
+  rotate: false
+  xy: 2, 6
+  size: 22, 26
+  orig: 22, 26
+  offset: 0, 0
+  index: -1
+C_L_Fog_03
+  rotate: true
+  xy: 154, 213
+  size: 18, 26
+  orig: 18, 26
+  offset: 0, 0
+  index: -1
+C_L_Leg_01
+  rotate: false
+  xy: 182, 55
+  size: 68, 79
+  orig: 72, 94
+  offset: 4, 15
+  index: -1
+C_L_Leg_02
+  rotate: 180
+  xy: 219, 27
+  size: 31, 36
+  orig: 31, 36
+  offset: 0, 0
+  index: -1
+C_L_Leg_03
+  rotate: 270
+  xy: 63, 36
+  size: 45, 50
+  orig: 48, 50
+  offset: 3, 0
+  index: -1
+C_Mouth
+  rotate: false
+  xy: 26, 4
+  size: 19, 13
+  orig: 19, 13
+  offset: 0, 0
+  index: -1
+C_Particle_01
+  rotate: false
+  xy: 2, 227
+  size: 5, 4
+  orig: 5, 4
+  offset: 0, 0
+  index: -1
+C_Particle_02
+  rotate: false
+  xy: 9, 227
+  size: 5, 4
+  orig: 5, 4
+  offset: 0, 0
+  index: -1
+C_R_Ear
+  rotate: false
+  xy: 184, 171
+  size: 42, 60
+  orig: 42, 60
+  offset: 0, 0
+  index: -1
+C_R_Eye
+  rotate: false
+  xy: 227, 196
+  size: 21, 35
+  orig: 21, 35
+  offset: 0, 0
+  index: -1
+C_R_Fog_01
+  rotate: false
+  xy: 173, 5
+  size: 32, 17
+  orig: 32, 17
+  offset: 0, 0
+  index: -1
+C_R_Leg_01
+  rotate: 270
+  xy: 104, 29
+  size: 68, 77
+  orig: 68, 77
+  offset: 0, 0
+  index: -1
+C_R_Leg_02
+  rotate: false
+  xy: 2, 195
+  size: 41, 36
+  orig: 41, 36
+  offset: 0, 0
+  index: -1
+C__L_Fog_02
+  rotate: 180
+  xy: 146, 7
+  size: 34, 34
+  orig: 34, 35
+  offset: 0, 0
+  index: -1
