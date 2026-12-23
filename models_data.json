@@ -20,7 +20,7 @@
         "Rarity_5": "五星",
         "Rarity_6": "六星"
     },
-    "gameDataVersionDescription": "Producer: ArkUnpacker 5\nDate: 2026-12-04\n",
+    "gameDataVersionDescription": "Producer: ArkUnpacker 5\nDate: 2026-12-23\n",
     "gameDataServerRegion": "zh_CN",
     "data": {
         "285_medic2": {
@@ -8554,6 +8554,63 @@
                 ".skel": "build_char_1045_svash2_sale#20.skel"
             }
         },
+        "002_amiya_sale#21": {
+            "assetId": "build_char_002_amiya_sale#21",
+            "type": "Operator",
+            "style": "BuildingSkin",
+            "name": "阿米娅",
+            "appellation": "Amiya",
+            "skinGroupId": "2026#sale#5",
+            "skinGroupName": "忒斯特收藏/XXIII",
+            "sortTags": [
+                "Operator",
+                "Rarity_5",
+                "Skinned"
+            ],
+            "assetList": {
+                ".atlas": "build_char_002_amiya_sale#21.atlas",
+                ".png": "build_char_002_amiya_sale#21.png",
+                ".skel": "build_char_002_amiya_sale#21.skel"
+            }
+        },
+        "4133_logos_sale#21": {
+            "assetId": "build_char_4133_logos_sale#21",
+            "type": "Operator",
+            "style": "BuildingSkin",
+            "name": "逻各斯",
+            "appellation": "Logos",
+            "skinGroupId": "2026#sale#5",
+            "skinGroupName": "忒斯特收藏/XXIII",
+            "sortTags": [
+                "Operator",
+                "Rarity_6",
+                "Skinned"
+            ],
+            "assetList": {
+                ".atlas": "build_char_4133_logos_sale#21.atlas",
+                ".png": "build_char_4133_logos_sale#21.png",
+                ".skel": "build_char_4133_logos_sale#21.skel"
+            }
+        },
+        "4132_ascln_sale#21": {
+            "assetId": "build_char_4132_ascln_sale#21",
+            "type": "Operator",
+            "style": "BuildingSkin",
+            "name": "阿斯卡纶",
+            "appellation": "Ascalon",
+            "skinGroupId": "2026#sale#5",
+            "skinGroupName": "忒斯特收藏/XXIII",
+            "sortTags": [
+                "Operator",
+                "Rarity_6",
+                "Skinned"
+            ],
+            "assetList": {
+                ".atlas": "build_char_4132_ascln_sale#21.atlas",
+                ".png": "build_char_4132_ascln_sale#21.png",
+                ".skel": "build_char_4132_ascln_sale#21.skel"
+            }
+        },
         "208_melan_epoque#1": {
             "assetId": "build_char_208_melan_epoque#1",
             "type": "Operator",
@@ -10687,6 +10744,25 @@
                 ".atlas": "build_char_4203_kichi_epoque#61.atlas",
                 ".png": "build_char_4203_kichi_epoque#61.png",
                 ".skel": "build_char_4203_kichi_epoque#61.skel"
+            }
+        },
+        "4213_skybx_epoque#62": {
+            "assetId": "build_char_4213_skybx_epoque#62",
+            "type": "Operator",
+            "style": "BuildingSkin",
+            "name": "天空盒",
+            "appellation": "Skybox",
+            "skinGroupId": "2026#epoque#13",
+            "skinGroupName": "时代/LXII",
+            "sortTags": [
+                "Operator",
+                "Rarity_5",
+                "Skinned"
+            ],
+            "assetList": {
+                ".atlas": "build_char_4213_skybx_epoque#62.atlas",
+                ".png": "build_char_4213_skybx_epoque#62.png",
+                ".skel": "build_char_4213_skybx_epoque#62.skel"
             }
         },
         "120_hibisc_nian#1": {
@@ -58363,6 +58439,26 @@
                 ".skel": "enemy_9040_accrit.skel"
             }
         },
+        "dyn_illust_002_amiya_sale#21": {
+            "assetId": "dyn_illust_002_amiya_sale#21",
+            "type": "DynIllust",
+            "style": null,
+            "name": "阿米娅",
+            "appellation": "Amiya",
+            "skinGroupId": "2026#sale#5",
+            "skinGroupName": "忒斯特收藏/XXIII",
+            "sortTags": [
+                "Operator",
+                "Rarity_5",
+                "Skinned",
+                "DynIllust"
+            ],
+            "assetList": {
+                ".atlas": "dyn_illust_char_002_amiya_sale#21.atlas",
+                ".png": "dyn_illust_char_002_amiya_sale#21.png",
+                ".skel": "dyn_illust_char_002_amiya_sale#21.skel"
+            }
+        },
         "dyn_illust_003_kalts_boc#6": {
             "assetId": "dyn_illust_003_kalts_boc#6",
             "type": "DynIllust",
@@ -60249,6 +60345,26 @@
                 ".atlas": "dyn_illust_char_4133_logos_ambienceSynesthesia#6.atlas",
                 ".png": "dyn_illust_char_4133_logos_ambienceSynesthesia#6.png",
                 ".skel": "dyn_illust_char_4133_logos_ambienceSynesthesia#6.skel"
+            }
+        },
+        "dyn_illust_4133_logos_sale#21": {
+            "assetId": "dyn_illust_4133_logos_sale#21",
+            "type": "DynIllust",
+            "style": null,
+            "name": "逻各斯",
+            "appellation": "Logos",
+            "skinGroupId": "2026#sale#5",
+            "skinGroupName": "忒斯特收藏/XXIII",
+            "sortTags": [
+                "Operator",
+                "Rarity_6",
+                "Skinned",
+                "DynIllust"
+            ],
+            "assetList": {
+                ".atlas": "dyn_illust_char_4133_logos_sale#21.atlas",
+                ".png": "dyn_illust_char_4133_logos_sale#21.png",
+                ".skel": "dyn_illust_char_4133_logos_sale#21.skel"
             }
         },
         "dyn_illust_4134_cetsyr_epoque#50": {
